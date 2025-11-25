@@ -201,4 +201,4 @@ Next delete Certificate
 Next delete Route 53 record
 Next delete NAT GW
 Next delete Elastic IP. This came because of NATGW
-Next delete VPC
+Next delete VPC.
